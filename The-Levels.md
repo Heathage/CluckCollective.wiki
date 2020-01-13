@@ -1,6 +1,8 @@
 ## Chapter 1: Tutorial
 ### 1A: Repair office computers
+The player enters the headquarters and goes to the office where they fix some computers. This teaches them basic hacking mechanics
 ### 1B: Journey to the elevator
+The player then journeys through the warehouse and has to repair an elevator. The repairing fails, and they are dropped into a forbidden section of the warehouse
 ## Chapter 2: Warehouse
 ### 2A: Forbidden zone
 The player find themselves dropped into an area they are not authorised to be in, they must stay hidden as they discover the drones that survey it are more than willing to use deadly force when finding intruders. The player's goal at this point is to survive and look for ways to escape.
