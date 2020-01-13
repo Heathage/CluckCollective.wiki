@@ -1,6 +1,6 @@
-Main character
-Rosa Guy
-Supervisor
-Ian Moore
-Business Cutouts
-PA Announcer
+* Main character
+* Rosa Guy
+* Supervisor
+* Ian Moore
+* Business Cutouts
+* PA Announcer
