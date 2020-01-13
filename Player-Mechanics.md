@@ -1,0 +1,21 @@
+* WASD - Move
+* Shift - Run
+* Ctrl - Crouch
+* E/RMB - Interact/pick up(drop)
+* Scroll Wheel - Inspect held object
+* Q/LMB - Throw
+* Mouse - Observe
+* Enter - Answer Calls(from [supervisor](Supervisor))
+
+Interact - Visual indication when an object is interactable through text for the first time each type of interactable item is shown in the game, if an object is able to be picked up it will be outlined with a white border.
+
+Throw - Some objects can be thrown, the velocity/trajectory of the throw is determined by the objects [weight/height class]([[Weight Class]]). 
+## Types of interactions
+* Throwable/pickupable - Objects that when picked up can be inspected, dropped and/or thrown.
+* Movable Objects - When interacted with can be moved by the player using Move controls
+* [Hack Terminals - When interacted with the player enters the hack menu for that specific terminal.](Hacking)
+* Open/Close Door
+* Climb Ladder/Climb
+* Push Button
+
+
