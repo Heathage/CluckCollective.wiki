@@ -17,5 +17,5 @@ Throw - Some objects can be thrown, the velocity/trajectory of the throw is dete
 * Open/Close Door - self explanatory (didn't want to feel left out with no text).
 * Climb Ladder - When interacted with the player climbs.
 * Push Button - When interacted with, does something based on context.
-* Miscellaneous story reasons - Examples include picking up items such as the [[AR Goggles]](AR Goggles) and [[Alexa]](Alexa-Guy).
+* Miscellaneous story reasons - Examples include picking up items such as the [[AR Goggles]](AR-Goggles) and [[Alexa]](Alexa-Guy).
 
