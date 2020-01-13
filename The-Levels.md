@@ -15,7 +15,7 @@ The player encounters a puzzle that must be solved by starting a fire. During th
 After escaping the warehouse, the player journeys to the offices, where their goal is to hack computers and gather evidence of shady activity. Certain computers in each room have incriminating evidence but most do not, these computers are visually more important. After finding as many of these computers as the player can (4) another contracted worker hired to fix drones in the office notices you.
 ### 3B: Contracted Drone Repairman
 While hacking into the 4th computer the player receives messages from another contracted worker. After some dialogue, this character quickly develops into an obstacle for the player who's goal is to tell on you and prevent you from uploading the information. He hacks your computer whenever you try to upload, deploys more drones into areas that you previously passed through, locks doors and is generally a pain in the ass. He also inadvertently gives the player the idea to go to the penthouse and get the boss to confess his sins in person.
-###3C: Speedy Bean
+### 3C: Speedy Bean
 After locking the drone repairman in the security office, the player must now make a rush to reach the penthouse before the offices open for the day
 ## Chapter 4: Penthouse
 ### 4A: Ian Moore takes a shower
