@@ -1,6 +1,7 @@
 ![Business Lad](https://img3.stockfresh.com/files/r/ra2studio/m/62/6732404_stock-photo-business-person-climbing-up-on-colourful-chart-pillars-concept.jpg)
 
-## Narrative told through environmental storytelling and exploration Using hints given in the industrial building to tell the story of Condo's transgressions
+## Narrative told through environmental storytelling and exploration
+Using hints given in the industrial building to tell the story of Condo's transgressions
 
 ## Environmentally centric stealth mechanics
 The player must use whatever they can find in the environment in order to stay hidden and avoid being caught.
