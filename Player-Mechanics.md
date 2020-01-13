@@ -12,10 +12,10 @@ Interact - Visual indication when an object is interactable through text for the
 Throw - Some objects can be thrown, the velocity/trajectory of the throw is determined by the objects [weight/height class](Weight-Class). 
 ## Types of interactions
 * Throwable/pickupable - Objects that when picked up can be inspected, dropped and/or thrown.
-* Movable Objects - When interacted with can be moved by the player using Move controls
+* Movable Objects - When interacted with can be moved by the player using Move controls.
 * [Hack Terminals - When interacted with the player enters the hack menu for that specific terminal.](Hacking)
-* Open/Close Door
-* Climb Ladder/Climb
-* Push Button
-* Miscellaneous story reasons
+* Open/Close Door - self explanatory (didn't want to feel left out with no text).
+* Climb Ladder - When interacted with the player climbs.
+* Push Button - When interacted with, does something based on context.
+* Miscellaneous story reasons - Examples include picking up items such as the [[AR Goggles]](AR Goggles) and [[Alexa]](Alexa-Guy).
 
