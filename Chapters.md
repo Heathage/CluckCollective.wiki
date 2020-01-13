@@ -19,3 +19,4 @@ While hacking into the 4th computer the player receives messages from another co
 After locking the drone repairman in the security office, the player must now make a rush to reach the penthouse before the offices open for the day
 ## Chapter 4: Penthouse
 ### 4A: Ian Moore takes a shower
+one hack puzzle to make Ian's shower conversation public.
