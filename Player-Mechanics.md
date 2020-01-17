@@ -3,7 +3,7 @@
 * Ctrl - Crouch
 * E/RMB - Interact/pick up(drop)
 * Scroll Wheel - Inspect held object
-* Q/LMB - Throw
+* LMB - Throw
 * Mouse - Observe
 * Enter - Answer Calls(from [supervisor](Supervisor))
 
