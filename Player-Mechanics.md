@@ -19,3 +19,8 @@ Throw - Some objects can be thrown, the velocity/trajectory of the throw is dete
 * Push Button - When interacted with, does something based on context.
 * Miscellaneous story reasons - Examples include picking up items such as the [AR Goggles](AR-Goggles) and [Alexa](Alexa-Guy).
 
+##Enemy Interactions
+* When player detected by an enemy/drone the drones enter a state of alertness. 
+* If player is in line of sight of an enemy/drone in state of alert, the enemy will initiate combat/intruder control methods.
+* Different enemy types have different methods of controlling the player.
+
