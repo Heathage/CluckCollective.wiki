@@ -1,9 +1,9 @@
 * WASD - Move
 * Shift - Run
 * Ctrl - Crouch
-* E/RMB - Interact/pick up(drop)
+* LMB - Interact/pick up(drop)
 * Scroll Wheel - Inspect held object
-* LMB - Throw
+* RMB - Throw
 * Mouse - Observe
 * Enter - Answer Calls(from [supervisor](Supervisor))
 
