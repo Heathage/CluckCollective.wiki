@@ -1,7 +1,8 @@
 * WASD - Move
 * Shift - Run
-* C - Crouch
-* LMB - Interact/pick up(drop)
+* Ctrl - Crouch
+* C - Toggle Crouch
+* LMB/F - Interact/pick up(drop)
 * Scroll Wheel - Inspect held object
 * RMB - Throw
 * Mouse - Observe
