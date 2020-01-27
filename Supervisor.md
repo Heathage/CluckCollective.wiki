@@ -1,0 +1,1 @@
+This guy is your manager. he's a bit of a dick but you know, he's not jeff bezos.
