@@ -8,6 +8,7 @@ Section -  parts or puzzles of the level that the player needs to get past or so
 
 # Chapter
 * In each chapter there must be space for narrative development to take place. How much space is dependent on the script for that chapter.
+* Level of difficulty should usually increase at the beginning of a new chapter. (new drone type, or environmental change. 
 
 # Level 
 * The player must know the game-play goal of the puzzle they are on or at least have a goal that leads to the game-play goal. E.g. the player must know there is a locked door so they can know that they need to get through it.
@@ -16,6 +17,7 @@ Section -  parts or puzzles of the level that the player needs to get past or so
 # Section
 * Excluding tutorial levels aim to include at least 2 different possible solutions to each section. (to achieve this use a variety of hack terminals, movable/throw-able objects and stealth options.
 * There must be safe spaces for the player to stand in either at the beginning or midway through a section.
+* 
 
 # Tutorials
 * Tutorial levels must teach the player a core mechanic or help the player improve at utilising a core mechanic.
