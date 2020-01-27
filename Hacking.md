@@ -5,10 +5,12 @@ Examples of hack terminals:
 * Maintenance Panel
 * Portable Devices
 * Techy Door locks
+* Rosa Devices
 
 Examples of hackable features:
 * Ceiling Lights
 * Doors
 * Fire Sprinklers
 * Heavy Machinery
+* Speakers
 * 
