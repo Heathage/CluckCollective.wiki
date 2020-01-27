@@ -1,7 +1,9 @@
 Can we call this a bible? I'm jealous of the art department.
 
 Chapter - the narrative segment of the game that the player is in.
+
 Level - is a sub-division of a chapter, a section with a game-play goal.
+
 Section -  parts or puzzles of the level that the player needs to get past or solve in order to reach the game-play goal.
 
 # Chapter
