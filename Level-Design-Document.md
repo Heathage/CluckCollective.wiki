@@ -2,13 +2,13 @@ Can we call this a bible? I'm jealous of the art department.
 
 Chapter - the narrative segment of the game that the player is in.
 
-Level - is a sub-division of a chapter, a section with a game-play goal.
+Level - is a sub-division of a chapter, has a specific game-play goal.
 
 Section -  parts or puzzles of the level that the player needs to get past or solve in order to reach the game-play goal.
 
 # Chapter
 * In each chapter there must be space for narrative development to take place. How much space is dependent on the script for that chapter.
-* Level of difficulty should usually increase at the beginning of a new chapter. (new drone type, or environmental change. 
+* Level of difficulty should usually increase at the beginning of a new chapter (new drone type, or environmental change). 
 
 # Level 
 * The player must know the game-play goal of the puzzle they are on or at least have a goal that leads to the game-play goal. E.g. the player must know there is a locked door so they can know that they need to get through it.
