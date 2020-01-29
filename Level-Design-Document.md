@@ -22,3 +22,11 @@ Section -  parts or puzzles of the level that the player needs to get past or so
 # Tutorials
 * Tutorial levels must teach the player a core mechanic or help the player improve at utilising a core mechanic.
 * Tutorial levels must not be too difficult or keep the player from progressing forwards for too long.
+
+# Modular Environment
+* Door Height - 3 metres
+* Door width - 0.5 metres
+* Elevator door width - 1 metre
+* Service Elevator size 5x5x3 metres
+* Stair height - ?
+* 
