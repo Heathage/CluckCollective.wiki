@@ -36,3 +36,4 @@ Section -  parts or puzzles of the level that the player needs to get past or so
 | Forklift Elevator Door (Space) | 2.5m | 3m | 1m |
 | Forklift Elevator (Space) | 5m | 5m | 3m |
 | Regular Door (Space) | 1.5m | 2.5m | 0.5m |
+| Staircase | 3m | 2m | 3m |
