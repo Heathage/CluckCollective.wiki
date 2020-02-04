@@ -12,7 +12,7 @@ He is an obstacle for the player to overcome. He also contrasts Alex Guy as he i
 
 ### Backstory
 
-
+He is a contract repairman (much like the player), but is motivated by greed and does not want to 'betray' his employer. 
 
 ### Personality
 
