@@ -1,7 +1,7 @@
 
-**Alex Guy**
+## **Alex Guy**
 
-_Who is he?_
+### Who is he?
 
 He talks to the player while they are in the warehouse and guides them out of it. 
 
@@ -9,16 +9,16 @@ He is an ordinary worker who was against Condo’s practises (e.g. working condi
 
 He currently wants to escape where he is trapped, but is unable to. His long-term goal is to make Condo change how it treats its workers. 
 
-_Purpose in story?_
+### Purpose in story
 
 He is located in the Warehouse (trapped?) and speaks to the player through Rosas (totally not Alexas). He has a similar role to Glados and Wheatly in the Portal games (character talking to the player that they cannot see) however, he guides the player as opposed to being an obstacle for them.
 
-He informs the player of some secret inner-working things at Condo and that he was planning to do something about it.
+He informs the player of some secret inner-working things at Condo and that he was planning to do something about it. (e.g. planning a rebellion) When doing this, he would inform the player of the offices, the next area in the game. 
 
 He dies a sad and tragic death as the player leaves/escapes the warehouse. 
 
 
-_Backstory_
+### Backstory
 
 He worked at Condo, near/at the bottom of the hierarchy within the company.
 
@@ -30,13 +30,13 @@ Rebelling against Condo?
 
 Opposed to Condo (similar to the player’s goal in the game), was planning a rebellion with other workers within Condo (‘passing the torch’). This would make his goal similar to the player’s final goal and, in theory, more relatable as such.
 
-_Personality_
+### Personality
 
 He starts off being relieved that he found someone, but also stressed as he is trapped. 
 
 He finds comfort in the player as they will try to rescue him. (A symbiotic relationship between him and the player as the player gives him hope and he guides the player around the warehouse). 
 
-_Voice Lines_
+### Dialogue
 
 Introduction: 
 
@@ -51,7 +51,7 @@ This dialogue is Alex discussing his plan with the player. This is the long-term
 "You know, you don't seem that fond of Condo. Don't worry, neither am I. In fact, not many people who work here are. I'm telling you this because we have a bit of a… radical plan. We have most of the pieces in place, we just need someone who can make their way up the building, preferably without being seen. You see where I'm going with this, don't you? If you could get up to the Condo offices and tinker with the machines up there, you might just be able to sort out the messed up people up top."
 
 
-Bark Lines
+### Bark Lines
 
 These are all examples of what the character might say.
 
@@ -98,25 +98,25 @@ Player is near security (within the ring but not the field of view?): 
 “Sshhh, they’re close.”
 “”
 
-**Unhinged Repairman** (name not final)
+## **Unhinged Repairman** (name not final)
 
-Who is he?
+### Who is he?
 
 
 An antagonist to the player, is the character who speaks to them in the office level. He contrasts the player’s relationship with Alex Rosa (where they were friendly to each other) by being opposed to the player’s goal (he wants to stay in Condo’s good books).
 
 
-Purpose in story?
+### Purpose in story
 
 
 He is an obstacle for the player to overcome. He also contrasts Alex Guy as he is meant to make the player feel uncomfortable. 
 
 
-Backstory
+### Backstory
 
 
 
-Personality
+### Personality
 
 
 He is a crazy/unhinged worker who is loyal to Condo (and their money). 
@@ -124,7 +124,7 @@ He is a crazy/unhinged worker who is loyal to Condo (and their money). 
 He does not have much of a sense of morality and will casually say things that the player knows are bad (casually mentioning how he beats his wife, for example).
 
 
-Voice Lines 
+### Voice Lines 
 
 
 Introduction: 
@@ -132,7 +132,7 @@ Introduction: 
 "Did I hear a noise? I wonder who is there. A friend? A foe? Oh the excitement is killing me."
 
 
-Bark Lines
+### Bark Lines
 
 
 Player fails to hack: 
