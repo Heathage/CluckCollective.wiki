@@ -17,6 +17,7 @@ He is a crazy/unhinged worker who is loyal to Condo (and their money).
 He does not have much of a sense of morality and will casually say things that the player knows are bad (casually mentioning how he beats his wife, for example).
 
 ### Voice Lines 
+_These are currently just examples, they will be finalized at a later time._
 
 Introduction: 
 "Did I hear a noise? I wonder who is there. A friend? A foe? Oh the excitement is killing me."
@@ -38,28 +39,18 @@ Player successfully hacks:
 “You were bound to get there eventually.”
 “That one was clearly too easy."
 “Don't go thinking you're anything special.”
-“”
 
 Player is noticed by security: 
 
-"This is the fun part.”
-“Run run, as fast as you can" Playful
-“"
-“”
-“”
+"This is the fun part.” _Excited_
+“Run run, as fast as you can" _Playful_
 
 Player escapes from security: 
 
 “Well, that sucks.”
 “You got lucky this time."
-“”
-“”
-“”
 
 Player is near security (within the ring but not the field of view?): 
 
 "The suspense is killing me.”
 “What will you do now?” Curious
-“”
-“”
-“”
