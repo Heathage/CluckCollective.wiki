@@ -34,6 +34,7 @@ He starts off being relieved that he found someone, but also stressed as he is t
 He finds comfort in the player as they will try to rescue him. (A symbiotic relationship between him and the player as the player gives him hope and he guides the player around the warehouse). 
 
 ### Dialogue
+_These are currently just examples, they will be finalized at a later time._
 
 Introduction: 
 
@@ -43,14 +44,14 @@ This is the player's introduction to 'Alex Guy', he would be a friendly voice du
 Hello there, I'm the voice coming out of the Rosa. Ok, I know this is a bit out of the blue, but I'm kind of stuck here. The manager was meant to let me out before everyone left, but I think you can tell that didn't happen. I know you're a complete stranger, but I would owe you the world if you could get me out of here."
 
 
-This dialogue is Alex discussing his plan with the player. This is the long-term goal of the game. 
+_This dialogue is Alex discussing his plan with the player. This is the long-term goal of the game._
 
 "You know, you don't seem that fond of Condo. Don't worry, neither am I. In fact, not many people who work here are. I'm telling you this because we have a bit of a… radical plan. We have most of the pieces in place, we just need someone who can make their way up the building, preferably without being seen. You see where I'm going with this, don't you? If you could get up to the Condo offices and tinker with the machines up there, you might just be able to sort out the messed up people up top."
 
 
 ### Bark Lines
 
-These are all examples of what the character might say.
+_A bark line random bark line would play for the appropriate action. If this is too repetitive, then there could be a chance for one to play when it happens._
 
 
 Player fails to hack: 
