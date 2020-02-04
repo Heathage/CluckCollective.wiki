@@ -1,5 +1,5 @@
 
-## **Alex Guy**
+**Alex Guy**
 
 ### Who is he?
 
