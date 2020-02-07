@@ -37,7 +37,7 @@ Section -  parts or puzzles of the level that the player needs to get past or so
 | Forklift Elevator (Space) | 5m | 5m | 3m |
 | Regular Door (Space) | 1.5m | 2.5m | 0.5m |
 | Staircase | 3m | 2m | 3m |
-| Walkway Stairs (requires edges) | 1m | 2m | 3m | 
+| Walkway Stairs (requires edges as seperate) | 1m | 2m | 3m | 
 | Crate | 1.5m | 1.5m | 1.5m |
 | Trolley | 2ishm | 2ishm | 2ishm | 
 louis where art thou pls exist
